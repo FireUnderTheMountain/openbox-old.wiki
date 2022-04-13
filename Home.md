@@ -1,4 +1,6 @@
 Welcome to the openbox wiki!
 
 
-[New Featuers](dfd)
+[[Change Log|changelog]]
+
+[[New Features|new-features]]
